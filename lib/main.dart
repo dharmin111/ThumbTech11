@@ -5,6 +5,7 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:onesignal_flutter/onesignal_flutter.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
+import 'package:facebook_app_events/facebook_app_events.dart';
 
 // ✅ Services
 import 'Services/oneSignalNotificationService.dart';
@@ -41,7 +42,7 @@ import 'presentation/widgets/ReportDialog.dart';
 import 'presentation/widgets/BlockDialog.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
-
+final FacebookAppEvents facebookAppEvents = FacebookAppEvents();
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
@@ -52,7 +53,6 @@ void main() async {
   } catch (e) {
     print('⚠️ .env file not found, using default values');
   }
-
   // ================= FIREBASE =================
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   print("✅ Firebase Initialized");
@@ -60,6 +60,19 @@ void main() async {
   // ✅ Debug: Check if API key is loaded
   print('Android API Key: ${dotenv.env['Android_Google_Map_Api']}');
   print('iOS API Key: ${dotenv.env['IOS_Google_Map_Api']}');
+
+
+  if (!kIsWeb) {
+    try {
+      await facebookAppEvents.logEvent(
+        name: 'App_Launch',
+      );
+      print('✅ Meta App Launch Event Sent');
+    } catch (e) {
+      print('❌ Meta Event Error: $e');
+    }
+  }
+
 
   // ================= ONESIGNAL INIT (Mobile Only) =================
   if (!kIsWeb) {

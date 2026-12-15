@@ -88,6 +88,24 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<key>FacebookAppID</key>
+    <string>1121638907266076</string>
+
+    <key>FacebookClientToken</key>
+    <string>8a7bd4ba9bf25f367176c817a08daaf6</string>
+
+    <key>FacebookDisplayName</key>
+    <string>ThumbTech</string>
+
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>fb1121638907266076</string>
+            </array>
+        </dict>
+    </array>
 </dict>
 </plist>
 

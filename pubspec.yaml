@@ -3,7 +3,7 @@ description: "A new  Flutter project."
 publish_to: 'none'
 
 #version: 1.0.1+21
-version: 1.0.0+27
+version: 1.0.0+30
 
 environment:
   sdk: ^3.11.1
@@ -38,6 +38,7 @@ dependencies:
   geocoding: ^5.0.0
   geolocator: ^14.0.3
   connectivity_plus: ^7.3.1
+  facebook_app_events: ^0.34.0
 
 dev_dependencies:
   flutter_test:
