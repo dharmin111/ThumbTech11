@@ -97,6 +97,7 @@ class _ServiceDetailScreenState extends State<ServiceDetailScreen> {
   String getServiceType() {
     Map<String, String> serviceTypes = {
       'Washing Machine Repair': 'Washing Machine Repair',
+      'Water Purifier / RO Service': 'Water Purifier / RO Service',
       'Microwave Repair': 'Microwave Repair',
       'Refrigerator Repair': 'Refrigerator Repair',
       'AC Repair & Service': 'AC Repair & Service',

@@ -90,7 +90,7 @@
         <!-- Notification Channel -->
         <meta-data
             android:name="com.onesignal.NotificationChannel"
-            android:value="cbfb12cf-b86d-4007-95e6-8e6afc888a5b" />
+            android:value="6b1dafdc-fc3b-4ddf-9617-10d0a5e3733f" />
         <meta-data
             android:name="com.onesignal.NotificationChannelName"
             android:value="ThumbTech Notifications" />

@@ -8,7 +8,6 @@ import 'package:thumstechs/model/LocationModel.dart';
 import '../../Services/FirebaseFirestoreStorageCustomerOrder.dart';
 import '../../Services/TechnicianAvailabilityService.dart';
 import '../../model/ServiceRequestModel.dart';
-import 'BookingSuccessScreen.dart';
 import 'FindingTechnicianScreen.dart';
 import 'NoTechnicianFoundScreen.dart';
 

@@ -238,13 +238,15 @@ class OneSignalNotificationService {
 
       final payload = {
         'app_id': _oneSignalAppId,
-        'include_player_ids': [oneSignalId.toString()],
+        'include_aliases': {
+          'external_id': [userId],  // Firebase UID, jaise wZcBqNHyppf8QIUutz4zeA6uGUZ2
+        },
+        'target_channel': 'push',
         'headings': {'en': title},
         'contents': {'en': body},
         'data': data,
         'priority': 10,
-        'android_channel_id': 'cbfb12cf-b86d-4007-95e6-8e6afc888a5b',
-        'android_sound': 'notification_sound',
+        'android_channel_id': '6b1dafdc-fc3b-4ddf-9617-10d0a5e3733f',
         'ios_sound': 'notification_sound.wav',
       };
 
